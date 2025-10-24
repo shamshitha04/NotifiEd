@@ -1,0 +1,35 @@
+declare module 'lucide-react' {
+  import * as React from 'react';
+  export const BookOpen: React.ComponentType<any>;
+  export const Calendar: React.ComponentType<any>;
+  export const Users: React.ComponentType<any>;
+  export const Plus: React.ComponentType<any>;
+  export const Circle: React.ComponentType<any>;
+  export const ChevronUp: React.ComponentType<any>;
+  export const LucideIcon: React.ComponentType<any>;
+  export const Upload: React.ComponentType<any>;
+  export const LogOut: React.ComponentType<any>;
+  export const Download: React.ComponentType<any>;
+  export const Eye: React.ComponentType<any>;
+  export const Pencil: React.ComponentType<any>;
+  export const Trash2: React.ComponentType<any>;
+  export const Bell: React.ComponentType<any>;
+  export const Moon: React.ComponentType<any>;
+  export const Sun: React.ComponentType<any>;
+  export const GraduationCap: React.ComponentType<any>;
+  export const ChevronDown: React.ComponentType<any>;
+  export const ChevronLeft: React.ComponentType<any>;
+  export const ChevronRight: React.ComponentType<any>;
+  export const MoreHorizontal: React.ComponentType<any>;
+  export const Check: React.ComponentType<any>;
+  export const ArrowLeft: React.ComponentType<any>;
+  export const ArrowRight: React.ComponentType<any>;
+  export const X: React.ComponentType<any>;
+  export const PanelLeftIcon: React.ComponentType<any>;
+  export const GripVertical: React.ComponentType<any>;
+  export const Dot: React.ComponentType<any>;
+  export const Search: React.ComponentType<any>;
+  export const AlertCircle: React.ComponentType<any>;
+  export const PanelRight: React.ComponentType<any>;
+  export const FileText: React.ComponentType<any>;
+}

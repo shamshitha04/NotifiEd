@@ -1,0 +1,55 @@
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+*.tar.gz
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite config variations
+vite.config.ts.*
+
+# Local server/public builds
+server/public/
+server/logs/
+
+# Python
+backend/__pycache__/
+backend/*.db
+myenv/
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.log
+
+# Database files
+*.db
+notified.db
+
+# Vite cache
+.vite/
+
+# Python virtual environment
+myenv/
+venv/
+env/
+
+# Replit files
+.local/
+.replit
+replit.nix

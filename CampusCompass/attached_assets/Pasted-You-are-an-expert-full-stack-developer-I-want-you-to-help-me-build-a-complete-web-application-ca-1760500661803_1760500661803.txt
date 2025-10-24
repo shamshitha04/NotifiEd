@@ -1,0 +1,82 @@
+You are an expert full-stack developer.
+
+I want you to help me build a complete web application called **Smart Academic Information System**, designed for **Indian educational institutions**.
+
+### 🧩 Project Overview:
+This platform helps colleges and universities manage:
+1. **Syllabus updates** (faculty uploads and students get notified)
+2. **Holiday reminders** (admin adds holidays; students and faculty are notified)
+
+There are three roles:
+- **Student**
+- **Faculty**
+- **Admin**
+
+All communication happens through REST APIs built in FastAPI and displayed in React frontend.
+
+---
+
+### ⚙️ Tech Stack:
+- **Frontend:** React.js (Vite preferred)
+- **Backend:** FastAPI (Python)
+- **Database:** PostgreSQL (use SQLite in development)
+- **Auth:** JWT-based authentication
+- **Styling:** Tailwind CSS (simple UI)
+- **Notifications:** Database-stored + Email reminder (optional)
+- **Timezone:** Indian Standard Time (IST)
+
+---
+
+### 🎯 Core Functionalities:
+
+#### 👨‍🎓 Student:
+- Login/Register
+- View syllabus
+- View upcoming holidays
+- Receive notifications for syllabus updates and holidays
+
+#### 👩‍🏫 Faculty:
+- Login/Register
+- Upload or update syllabus for their subjects
+- View holidays
+- Receive notifications for new holidays
+
+#### 👨‍💼 Admin:
+- Login/Register
+- Add, edit, or delete holidays
+- Manage users
+- Send notifications to faculty and students
+
+---
+
+### 📘 API Design (FastAPI)
+**Base URL:** `/api/v1`
+
+**Auth Routes**
+- POST `/auth/register`
+- POST `/auth/login`
+- GET `/auth/me`
+
+**Syllabus Routes**
+- POST `/syllabus/` → upload new syllabus (faculty)
+- PUT `/syllabus/{id}` → update syllabus
+- GET `/syllabus/` → view all syllabi (students/faculty)
+- GET `/syllabus/{id}` → view syllabus details
+- DELETE `/syllabus/{id}` → delete syllabus (admin/faculty)
+
+**Holiday Routes**
+- POST `/holidays/` → add holiday (admin)
+- GET `/holidays/` → list all holidays
+- GET `/holidays/upcoming` → view upcoming holidays
+- PUT `/holidays/{id}` → update holiday (admin)
+- DELETE `/holidays/{id}` → delete holiday (admin)
+
+**Notification Routes**
+- GET `/notifications/` → view user notifications
+- PUT `/notifications/{id}/read` → mark as read
+- DELETE `/notifications/{id}` → delete notification
+
+---
+
+### 🧱 Folder Structure Suggestion (Backend)
+
